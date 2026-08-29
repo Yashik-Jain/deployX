@@ -1,4 +1,4 @@
-# Vercel Prototype Project
+# deployX Project
 
 This repository is a small prototype of a Vercel-like deployment flow. At the current stage, it contains three separate Node.js services working together to:
 
